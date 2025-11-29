@@ -1,0 +1,28 @@
+RANDOM FOREST CLASSIFICATION REPORT
+============================================================
+              precision    recall  f1-score   support
+
+         DoS       0.99      0.93      0.96      8095
+      Normal       0.87      0.99      0.93     11245
+       Probe       0.95      0.88      0.92      2157
+         R2L       0.98      0.14      0.24      1009
+         U2R       1.00      0.32      0.48        38
+
+    accuracy                           0.92     22544
+   macro avg       0.96      0.65      0.70     22544
+weighted avg       0.93      0.92      0.91     22544
+
+
+XGBOOST CLASSIFICATION REPORT
+============================================================
+              precision    recall  f1-score   support
+
+         DoS       0.99      0.94      0.96      8095
+      Normal       0.88      0.99      0.94     11245
+       Probe       0.96      0.91      0.93      2157
+         R2L       0.98      0.22      0.36      1009
+         U2R       1.00      0.39      0.57        38
+
+    accuracy                           0.93     22544
+   macro avg       0.96      0.69      0.75     22544
+weighted avg       0.93      0.93      0.92     22544
